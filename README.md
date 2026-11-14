@@ -1,7 +1,7 @@
 
 <p>Web developer in progress with a strong interest in Data Stuctures in JAVA .</p>
 
-# Tech Stack  
+### Tech Stack  
 **Languages:**  
 - C++, Java, JavaScript, Typescript, Python 
 
