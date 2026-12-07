@@ -13,3 +13,5 @@
 - Git & GitHub, Postman
 - Linux (Bash Scripting), REST API's
 ---
+### 🌐 Portfolio
+Check out my personal portfolio website: [Harman's Portfolio](https://harmantech.vercel.app/in)
